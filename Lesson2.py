@@ -5,6 +5,7 @@ for i in range(n):
     elements.append(item)
 
 tup = tuple(elements)
+print(type(tup))
 print("Your tuple:", tup)
 if tup == tup[::-1]:
     print("The tuple is a palindrome!")
